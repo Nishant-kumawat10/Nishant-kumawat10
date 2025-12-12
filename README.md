@@ -58,7 +58,7 @@ flowchart TD
 ## 📡 Connect With Me
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/nishant-kumawat-5467601b2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/nishant-kumawat-a9b090394/" /></a>
   <a href="mailto:nishantkumawat29@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
 </div>
 
